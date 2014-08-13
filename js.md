@@ -28,3 +28,4 @@
 			`Template.item.created 做后运作 ； `
  `* destroyed  消除 ：对function的定义`
 			`Template.item.dstroyed = function(){console.log(“destroyed”,this.date)}  `
+12. `consle.log(“renderde”,this.data); 在consle中显示参数，参数是小括号里面的数`
