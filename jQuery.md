@@ -21,12 +21,10 @@ $("#**ParentHtmlId** **ChildrenHtmlElement**:even");    如$("#某ul的ID li：e
   _ more code， but more faster_    
 $("#**ParentHtmlId** **ChildrenHtmlElement**");     
 ->    
-$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");    如 $("#某ul的Id").find("li");     
-      
+$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");    如 $("#某ul的Id").find("li");           
 $("**HtmlElement**:last");     
 ->    
-$("**HtmlElement**").last();     如 $("li").last();     
-        
+$("**HtmlElement**").last();     如 $("li").last();            
 $("**HtmlElement**").first().next();    如 $("li").first().next();     
 第二个li     
 $("**HtmlElement**").first().parent();    如 $("li").first().parent();     
