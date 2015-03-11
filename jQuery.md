@@ -21,8 +21,7 @@ $("#**ParentHtmlId** **ChildrenHtmlElement**:even");
   _ more code， but more faster_    
 $("#**ParentHtmlId** **ChildrenHtmlElement**");     
 ->  
-$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");   
-  
+$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");     
 $("**ChildrenHtmlElement**:last");     
 ->    
 $("**ChildrenHtmlElement**".last(); 
