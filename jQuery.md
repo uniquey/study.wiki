@@ -1,5 +1,5 @@
 # Structure 结构
-* **Html  **  
+* **Html**    
 $("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");   
 $("#**ParentHtmlId** **ChildrenHtmlElement**");    
 * **Javascript**    
