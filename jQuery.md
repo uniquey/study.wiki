@@ -20,7 +20,7 @@ $("#**ParentHtmlId** **ChildrenHtmlElement**:even");    如$("#某ul的ID li：e
 * ** Traversal 捷径**    
   _ more code， but more faster_    
 $("#**ParentHtmlId** **ChildrenHtmlElement**");     
-->  
+->    
 $("#**ParentHtmlId**").find("**ChildrenHtmlElement**");    如 $("#某ul的Id").find("li");     
       
 $("**HtmlElement**:last");     
