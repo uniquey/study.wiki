@@ -35,9 +35,14 @@ $("#**ParentHtmlID**").children("**ChildrenHtmlElement**");    如 $("#某ul的I
 
 * **Javascript**    
 $(**document**).**ready**(function(){<**code**>});    
+  如$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>')}); 
+
     
 
 # Dom List jQuery词表
 * **$** 可代替jQuery，位于句首表示此句为jQuery的function
 * **text** 把该HtmlElement的显示的文字text改成后面的内容
-* **ready** will only run this code
+* **ready** will only run this code   
+
+
+# Web concole 网页试验
