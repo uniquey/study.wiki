@@ -35,7 +35,7 @@ $("#**ParentHtmlID**").children("**ChildrenHtmlElement**");    如 $("#某ul的I
 
 * **Javascript**    
 $(**document**).**ready**(function(){<**code**>});    
-  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>')});`（显示问题，后面的p后加了下划线，使用时需去掉） 
+  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>')});`    
 
     
 
