@@ -1,4 +1,10 @@
-# Structure 结构
+# Information 说明
+  例子：$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})
+   这行代码相当于$(document).ready(function(){$('h1').before($('<p>From ￥20000.00 two year</p>'))})
+   $(document).ready(function(){});   JS前缀，在DOM上运行{}内的function        
+   $('h1').before($('<p>From ￥20000.00 two year</p>'))   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】 
+  
+# First Structure 第一结构
 * **Html**    
 $("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");  如$("p").text("where to go");      
 $("#**ElementId**");  如$(#"xxId")    
@@ -35,14 +41,20 @@ $("#**ParentHtmlID**").children("**ChildrenHtmlElement**");    如 $("#某ul的I
 
 * **Javascript**    
 $(**document**).**ready**(function(){<**code**>});    
-  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>')});`    
+  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>');$('.**ClassName**').before(price);});`   
+ 
 
     
 
 # Dom List jQuery词表
 * **$** 可代替jQuery，位于句首表示此句为jQuery的function
 * **text** 把该HtmlElement的显示的文字text改成后面的内容
-* **ready** will only run this code   
-
+* **ready** will only run this code，格式：ready(<element>) 
+> ways to add some nodes to the DOM  
+* **append**    在该class前增加后面的element，格式：`$('.**ClassName**').append(<element>)`    
+* **prepend**    ，格式：`.prepend(<element>)`    
+* **after**    ，格式：`.after(<element>)`    
+* **before**    ，格式：`.before(<element>)`    
+    
 
 # Web concole 网页试验
