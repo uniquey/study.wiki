@@ -54,9 +54,13 @@ $(**document**).**ready**(function(){<**code**>});
 * **ready** will only run this code，格式：ready(<element>) 
 > ways to add some nodes to the DOM  
 * **append**    add the element to the bottom of the class ，在这个class下面最后一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').append(<element>)`    
+* **appendTo**    跟append一个意思，结构不一样；格式：`<element>.appendTo($('.**ClassName**'))`  
 * **prepend**    add the element to the top of the class ，在这个class下面第一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').prepend(<element>)`    
+* **prependTo**    跟prepend一个意思，结构不一样；格式：`<element>.prependTo($('.**ClassName**'))`   
 * **after**    在该class后并列增加后面的element，格式：`$('.**ClassName**').after(<element>)`    
+* **insertAfter**    跟after一个意思，结构不一样；格式：`<element>.insertAfter($('.**ClassName**'))`    
 * **before**    在该class前并列增加后面的element，格式：`$('.**ClassName**').before(<element>)`    
+* **insertBefore**    跟before一个意思，结构不一样；格式：`<element>.insertBefore($('.**ClassName**'))`    
     
 
 # Web concole 网页试验
