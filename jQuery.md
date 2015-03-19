@@ -1,8 +1,12 @@
 # Information 说明
+ ## 倒装结构
   例子：`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})`   
    这行代码相当于`$(document).ready(function(){$('h1').before($('<p>From ￥20000.00 two year</p>'))})`   
   ` $(document).ready(function(){});   JS前缀，在DOM上运行{}内的function`        
    `$('h1').before($('<p>From ￥20000.00 two year</p>'))`   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】   
+    这个也可以写成正序的结构：`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})`   
+   这行代码相当于`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');price.insertBefore($('h1'))})` 
+   也就是$(document).ready(function(){$('<p>From ￥20000.00 two year</p>').insertBefore($('h1'))})
    
 # First Structure 第一结构
 * **Html**    
