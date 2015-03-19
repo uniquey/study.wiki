@@ -1,9 +1,9 @@
 # Information 说明
-  ```例子：$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})
+  例子：$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})
    这行代码相当于$(document).ready(function(){$('h1').before($('<p>From ￥20000.00 two year</p>'))})
    $(document).ready(function(){});   JS前缀，在DOM上运行{}内的function        
-   $('h1').before($('<p>From ￥20000.00 two year</p>'))   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】 
-  ```
+   $('h1').before($('<p>From ￥20000.00 two year</p>'))   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】   
+   
 # First Structure 第一结构
 * **Html**    
 $("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");  如$("p").text("where to go");      
