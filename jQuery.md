@@ -49,10 +49,10 @@ $(**document**).**ready**(function(){<**code**>});
 * **text** 把该HtmlElement的显示的文字text改成后面的内容
 * **ready** will only run this code，格式：ready(<element>) 
 > ways to add some nodes to the DOM  
-* **append**    在该class前增加后面的element，格式：`$('.**ClassName**').append(<element>)`    
-* **prepend**    ，格式：`.prepend(<element>)`    
-* **after**    ，格式：`.after(<element>)`    
-* **before**    ，格式：`.before(<element>)`    
+* **append**    add the element to the bottom of the class ，在这个class下面最后一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').append(<element>)`    
+* **prepend**    add the element to the top of the class ，在这个class下面第一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').prepend(<element>)`    
+* **after**    在该class后并列增加后面的element，格式：`$('.**ClassName**').after(<element>)`    
+* **before**    在该class前并列增加后面的element，格式：`$('.**ClassName**').before(<element>)`    
     
 
 # Web concole 网页试验
