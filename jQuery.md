@@ -1,47 +1,45 @@
 # Information 说明
-  例子：$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})
-   这行代码相当于$(document).ready(function(){$('h1').before($('<p>From ￥20000.00 two year</p>'))})
-   $(document).ready(function(){});   JS前缀，在DOM上运行{}内的function        
-   $('h1').before($('<p>From ￥20000.00 two year</p>'))   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】   
+  例子：`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})`   
+   这行代码相当于`$(document).ready(function(){$('h1').before($('<p>From ￥20000.00 two year</p>'))})`   
+  ` $(document).ready(function(){});   JS前缀，在DOM上运行{}内的function`        
+   `$('h1').before($('<p>From ￥20000.00 two year</p>'))`   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】   
    
 # First Structure 第一结构
 * **Html**    
-$("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");  如$("p").text("where to go");      
-$("#**ElementId**");  如$(#"xxId")    
-$("#**ParentHtmlId** **ChildrenHtmlElement**");  如$("#某ul的Id li");     
+$("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");  如`$("p").text("where to go");`      
+$("#**ElementId**");  如`$(#"xxId")`    
+$("#**ParentHtmlId** **ChildrenHtmlElement**");  如`$("#某ul的Id li"); `    
   DOM前ID和ELement之间为space的这种情况，id为母系ID的其下所有的子系/孙系...的全部该Element都包括在内    
-$("#**ParentHtmlId** > **ChildrenHtmlElement**");   如$("#xx ul的Id > li");   
+$("#**ParentHtmlId** > **ChildrenHtmlElement**");   如`$("#xx ul的Id > li");`   
    DOM前ID和ELement之间为空格>空格这种情况，id为母系ID下的，只有子系Element起作用，孙系或祖孙系以下的不起作用  
-$(".**ClassName**,#**ElementID**");    如$(".container" , "#xxID");    
+$(".**ClassName**,#**ElementID**");    如`$(".container" , "#xxID")`;    
    这里可同时选中Class为“classname”的和Id为“elementID”的Element，两个Element之间用‘，’隔开 
-$("#**ParentHtmlId** **ChildrenHtmlElement**:first");    如$("#某ul的ID li：first");    
+$("#**ParentHtmlId** **ChildrenHtmlElement**:first");    如`$("#某ul的ID li：first");`    
    这里只选中ID为 “ParentHtmlId”的第一个子系Element     
-$("#**ParentHtmlId** **ChildrenHtmlElement**:last");    如$("#某ul的ID li：last");    
+$("#**ParentHtmlId** **ChildrenHtmlElement**:last");    如`$("#某ul的ID li：last");`    
    这里只选中ID为 “ParentHtmlId”的最后一个子系Element     
-$("#**ParentHtmlId** **ChildrenHtmlElement**:odd");    如$("#某ul的ID li：odd");     
+$("#**ParentHtmlId** **ChildrenHtmlElement**:odd");    如`$("#某ul的ID li：odd");`     
    这里只选中ID为 “ParentHtmlId”的中间的子系Element   
-$("#**ParentHtmlId** **ChildrenHtmlElement**:even");    如$("#某ul的ID li：even");    
+$("#**ParentHtmlId** **ChildrenHtmlElement**:even");    如`$("#某ul的ID li：even");`    
    这里只选中ID为 “ParentHtmlId”的位置在“0,2,4,6,...."的子系Element   
 
 * ** Traversal 捷径**    
   _ more code， but more faster_    
-$("#**ParentHtmlId** **ChildrenHtmlElement**");     
-->    
-$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");    如 $("#某ul的Id").find("li");           
-$("**HtmlElement**:last");     
-->    
-$("**HtmlElement**").last();     如 $("li").last();            
-$("**HtmlElement**").first().next();    如 $("li").first().next();     
+`$("#**ParentHtmlId** **ChildrenHtmlElement**");` ->      
+`$("#**ParentHtmlId**").find("**ChildrenHtmlElement**");`    如 `$("#某ul的Id").find("li");`           
+`$("**HtmlElement**:last");`  ->         
+`$("**HtmlElement**").last();`     如 `$("li").last();`            
+`$("**HtmlElement**").first().next();`    如 `$("li").first().next();`     
 第二个li     
-$("**HtmlElement**").first().parent();    如 $("li").first().parent();     
+`$("**HtmlElement**").first().parent();`    如 `$("li").first().parent();`     
 此Element的母系element    
-$("#**ParentHtmlID**").children("**ChildrenHtmlElement**");    如 $("#某ul的ID").children("li" );     
+`$("#**ParentHtmlID**").children("**ChildrenHtmlElement**");`    如 `$("#某ul的ID").children("li" );`     
 此母系ID的子系element（只有子系，没有更下面的）    
 .children()与.find()的差别是，find是其下全部的子系/孙系...，children是only selects direct children    
 
 * **Javascript**    
 $(**document**).**ready**(function(){<**code**>});    
-  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>');$('.**ClassName**').before(price);});`   
+  如`$(**document**).**ready**(function(){var price = $('<p>from 399.99<p>');$('.**ClassName**').before(price);});`   `
  
 
     
