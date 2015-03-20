@@ -6,25 +6,37 @@
    `$('h1').before($('<p>From ￥20000.00 two year</p>'))`   此结构为jQuery语句，因此前面加$，后面的结构为倒装顺序，where .beofre （add what）【Add some nodes before where】   
     这个也可以写成正序的结构：`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');$('h1').before(price);})`   
    这行代码相当于`$(document).ready(function(){var price = $('<p>From ￥20000.00 two year</p>');price.insertBefore($('h1'))})` 
-   也就是$(document).ready(function(){$('<p>From ￥20000.00 two year</p>').insertBefore($('h1'))})
+   也就是$(document).ready(function(){$('<p>From ￥20000.00 two year</p>').insertBefore($('h1'))})     
    
-# First Structure 第一结构
+ ## 多层叠加
+`$(document).ready(function(){`
+  `$('.btn:last').on('click',function(){`
+    `$('h1').before($('<p>From ￥20000.00 two year</p>'))`
+    `$('.btn:last').remove()` 
+  `});`
+`});`
+   
+ ## this用法
+$(this).DOM(<element>)    
+$(this).closest('.className').DOM<element>  
+  
+# Structure 结构
 * **Html**    
-$("**HtmlElement**").**DOM**("**SomethingChangeAboutThisKey**");  如`$("p").text("where to go");`      
-$("#**ElementId**");  如`$(#"xxId")`    
-$("#**ParentHtmlId** **ChildrenHtmlElement**");  如`$("#某ul的Id li"); `    
-  DOM前ID和ELement之间为space的这种情况，id为母系ID的其下所有的子系/孙系...的全部该Element都包括在内    
-$("#**ParentHtmlId** > **ChildrenHtmlElement**");   如`$("#xx ul的Id > li");`   
-   DOM前ID和ELement之间为空格>空格这种情况，id为母系ID下的，只有子系Element起作用，孙系或祖孙系以下的不起作用  
-$(".**ClassName**,#**ElementID**");    如`$(".container" , "#xxID")`;    
-   这里可同时选中Class为“classname”的和Id为“elementID”的Element，两个Element之间用‘，’隔开 
-$("#**ParentHtmlId** **ChildrenHtmlElement**:first");    如`$("#某ul的ID li：first");`    
-   这里只选中ID为 “ParentHtmlId”的第一个子系Element     
-$("#**ParentHtmlId** **ChildrenHtmlElement**:last");    如`$("#某ul的ID li：last");`    
-   这里只选中ID为 “ParentHtmlId”的最后一个子系Element     
-$("#**ParentHtmlId** **ChildrenHtmlElement**:odd");    如`$("#某ul的ID li：odd");`     
-   这里只选中ID为 “ParentHtmlId”的中间的子系Element   
-$("#**ParentHtmlId** **ChildrenHtmlElement**:even");    如`$("#某ul的ID li：even");`    
+$("<HtmlElement>").**DOM**("**SomethingChangeAboutThisKey**");  如`$("p").text("where to go");`      
+$("#<ElementId>");  如`$(#"xxId")`    
+$("#<ParentHtmlId> <ChildrenHtmlElement>");  如`$("#某ul的Id li"); `    
+  DOM前ID和ELement之间为space的这种情况，id为母系ID的其下**所有的子系/孙系**...的全部**该Element**都包括在内    
+$("#<ParentHtmlId> > <ChildrenHtmlElement>");   如`$("#xx ul的Id > li");`   
+   DOM前ID和ELement之间为空格>空格这种情况，id为母系ID下的，**只有子系Element**起作用，孙系或祖孙系以下的不起作用  
+$(".<ClassName>,#<ElementID>");    如`$(".container" , "#xxID")`;    
+   这里可同时选中Class为“classname”的和Id为“elementID”的Element，**两个Element**之间用‘，’隔开 
+$("#<ParentHtmlId> <ChildrenHtmlElement>:first");    如`$("#某ul的ID li：first");`    
+   这里只选中ID为 “ParentHtmlId”的**第一个子系Element**     
+$("#<ParentHtmlId> <ChildrenHtmlElement>:last");    如`$("#某ul的ID li：last");`    
+   这里只选中ID为 “ParentHtmlId”的**最后一个子系Element**     
+$("#<ParentHtmlId> <ChildrenHtmlElement>:odd");    如`$("#某ul的ID li：odd");`     
+   这里只选中ID为 “ParentHtmlId”的**中间的子系Element **  
+$("#<ParentHtmlId> <ChildrenHtmlElement>:even");    如`$("#某ul的ID li：even");`    
    这里只选中ID为 “ParentHtmlId”的位置在“0,2,4,6,...."的子系Element   
 
 * ** Traversal 捷径**    
@@ -51,16 +63,23 @@ $(**document**).**ready**(function(){<**code**>});
 # Dom List jQuery词表
 * **$** 可代替jQuery，位于句首表示此句为jQuery的function
 * **text** 把该HtmlElement的显示的文字text改成后面的内容
-* **ready** will only run this code，格式：ready(<element>) 
+* **ready** will only run this code，run when the DOM is ready格式：`.ready(<element>)`     
+* **on**  runs when the event happens ，格式：`.on(<event>,<event handler>)`  ,例子：`$('button').on('click',function(){})`;    
+
+>location位置  
+* **closest** 格式：$(this).closest('.className').DOM<element>  ,离this最近的指定class
+
 > ways to add some nodes to the DOM  
 * **append**    add the element to the bottom of the class ，在这个class下面最后一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').append(<element>)`    
-* **appendTo**    跟append一个意思，结构不一样；格式：`<element>.appendTo($('.**ClassName**'))`  
+* **appendTo**    跟append一个意思，结构不一样；格式：`<element>.appendTo($('.<ClassName>'))`  
 * **prepend**    add the element to the top of the class ，在这个class下面第一个位置加上这个element（在该class内）；格式：`$('.**ClassName**').prepend(<element>)`    
-* **prependTo**    跟prepend一个意思，结构不一样；格式：`<element>.prependTo($('.**ClassName**'))`   
-* **after**    在该class后并列增加后面的element，格式：`$('.**ClassName**').after(<element>)`    
-* **insertAfter**    跟after一个意思，结构不一样；格式：`<element>.insertAfter($('.**ClassName**'))`    
-* **before**    在该class前并列增加后面的element，格式：`$('.**ClassName**').before(<element>)`    
-* **insertBefore**    跟before一个意思，结构不一样；格式：`<element>.insertBefore($('.**ClassName**'))`    
+* **prependTo**    跟prepend一个意思，结构不一样；格式：`<element>.prependTo($('.<ClassName>'))`   
+* **after**    在该class后并列增加后面的element，格式：`$('.<ClassName>').after(<element>)`    
+* **insertAfter**    跟after一个意思，结构不一样；格式：`<element>.insertAfter($('.<ClassName>'))`    
+* **before**    在该class前并列增加后面的element，格式：`$('.<ClassName>').before(<element>)`    
+* **insertBefore**    跟before一个意思，结构不一样；格式：`<element>.insertBefore($('.<ClassName>'))`    
     
+> ways to remove some nodes to the DOM  
+* **remove**  格式：`$('<element>').remove()` 
 
 # Web concole 网页试验
