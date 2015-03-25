@@ -19,6 +19,18 @@
  ## this用法
 $(this).DOM(<element>)    
 $(this).closest('.className').DOM<element>  
+
+ ## 多DOM联用
+$(this).closest('.className').find('#next').slideDown()
+
+ ## 多条件同效果
+ function **showTicket**(){
+        $(this).closest('.container').find('.next').slideDown();
+    }
+$(document).ready(function(){
+    $('.btn-success').on('click',**showTicket**);
+    $('h1').on('mouseover',**showTicket**);
+})
   
 # Structure 结构
 * **Html**    
@@ -81,5 +93,27 @@ $(**document**).**ready**(function(){<**code**>});
     
 > ways to remove some nodes to the DOM  
 * **remove**  格式：`$('<element>').remove()` 
+
+> Object Methosd 
+* **slideDown**  格式：`$('<element>').slideDown()`    
+* **slideUp**  格式：   `$('<element>').slideUp()`    
+* **slideToggle**  格式：  `$('<element>').slideToggle()`    
+
+> 其他
+* **alert**  alert不需要"$"符号，浏览器弹出提醒；格式：alert('Hello');  alert($('button'),length);   
+
+> Mouse Event
+* click
+* focusin
+* mousedown
+* mousemove
+* mouseover
+* mouseenter
+* dbclick
+* focusout
+* mouseup
+* mouseleave
+
+
 
 # Web concole 网页试验
