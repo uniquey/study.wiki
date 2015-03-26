@@ -32,6 +32,11 @@ $(document).ready(function(){
     $('h1').on('mouseover',**showTicket**);
 })
   
+ ## 设值
+var price = +$(this).closest('.lastClass').data('.className')
+   【use + to convent the string to a number】
+var quality = +$(this).val()
+
 # Structure 结构
 * **Html**    
 $("<HtmlElement>").**DOM**("**SomethingChangeAboutThisKey**");  如`$("p").text("where to go");`      
@@ -97,13 +102,17 @@ $(**document**).**ready**(function(){<**code**>});
 > Object Methosd 
 * **slideDown**  格式：`$('<element>').slideDown()`    
 * **slideUp**  格式：   `$('<element>').slideUp()`    
-* **slideToggle**  格式：  `$('<element>').slideToggle()`    
+* **slideToggle**  格式：  `$('<element>').slideToggle()`  
+下面的fade与slide methods 相似  
+* **fadeIn**  格式：  `$('<element>').fadeIn()`   
+* **fadeOut**  格式：  `$('<element>').fadeOut()`   
+* **fadeToggle**  fadeIn().comments on first click;fadeOut().comments on next click，格式：  `$('<element>').Toggle()`   
 
 > 其他
 * **alert**  alert不需要"$"符号，浏览器弹出提醒；格式：alert('Hello');  alert($('button'),length);   
 
 > Mouse Event
-* click
+* click 注意有时候：click event will"bubble up" to each parent node，可用此格式：$('.btn:last').on('click',function(**event**){event.preventDefault(); <ohterFunction>}；
 * focusin
 * mousedown
 * mousemove
@@ -114,6 +123,18 @@ $(**document**).**ready**(function(){<**code**>});
 * mouseup
 * mouseleave
 
+> Keyboard Event
+* keypress
+* keydown
+* keyup
 
+> Form Event
+* blur
+* select
+* change
+* focus
+* submit
+
+http://api.jquery.com/category/events
 
 # Web concole 网页试验
