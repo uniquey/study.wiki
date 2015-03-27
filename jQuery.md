@@ -99,6 +99,16 @@ $(**document**).**ready**(function(){<**code**>});
 > ways to remove some nodes to the DOM  
 * **remove**  格式：`$('<element>').remove()` 
 
+> ways to add or remove Class
+ * **addClass**   格式：`$('<element>').addClass('className')`  
+* **removeClass**   格式：`$('<element>').removeClass('className')`  
+* **toggleClass**  条件达到时addclass，再次实现条件则remove 格式：`$('<element>').toggleClass('className')` 
+
+> ways to add css
+* **css**   格式：`$(<element).css('cssName':'cssData');``$(<element).css('cssName:cssData','cssName2:cssData2');`  
+* **css**   Takes in a JavaScript object similar to the .css() methord, in the limited time .time可用数字代替毫秒数，也可用‘fast’，‘slow’表示   格式：`$(<element).animate({'cssName':'cssData'},time);``$(<element).animate({'cssName':'cssData'},'fast');`
+
+
 > Object Methosd 
 * **slideDown**  格式：`$('<element>').slideDown()`    
 * **slideUp**  格式：   `$('<element>').slideUp()`    
