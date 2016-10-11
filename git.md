@@ -1,4 +1,4 @@
-# 较全的git guide
+# 较全的中文版git guide
 http://jlord.us/git-it/index-zhtw.html
 
 
