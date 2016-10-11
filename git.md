@@ -1,3 +1,7 @@
+# 较全的git guide
+http://jlord.us/git-it/index-zhtw.html
+
+
 # git  从电脑传到网络
 ### 第一次操作：
 在github网上，点+ new repository
