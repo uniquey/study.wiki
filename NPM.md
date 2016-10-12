@@ -23,3 +23,6 @@ package.json中
 `npm install <modulename>`  
 如出错可用 
 `npm install <modulename> --save`  
+
+#发布package步骤： 
+npm publish
