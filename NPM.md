@@ -25,4 +25,5 @@ package.json中
 `npm install <modulename> --save`  
 
 #发布package步骤： 
-npm publish
+1、改版本  
+2、npm publish  
